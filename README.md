@@ -13,6 +13,12 @@ Tetikle elektrot süren, teleskopik gövdeli su altı kaynak tabancası tasarım
 
 ## Galeri
 
+### Animasyon
+
+![Tetik çekildikçe teleskop kapanıyor](renders/feed_animation.gif)
+
+[MP4](renders/feed_animation.mp4)
+
 ### Render
 
 <table>
