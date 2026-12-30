@@ -29,6 +29,14 @@ Tetikle elektrot süren, teleskopik gövdeli su altı kaynak tabancası tasarım
 | Tam strok | yaklaşık 25 tetik çekişi |
 | Ölçü (kablosuz, açık) | 359 × 90 × 265 mm |
 
+![Patlatılmış görünüm](renders/exploded.png)
+
+| Açık (yeni elektrot) | Kapalı (strok sonu) |
+|---|---|
+| ![](renders/hero.png) | ![](renders/retracted.png) |
+
+Animasyon: [`renders/feed_animation.mp4`](renders/feed_animation.mp4)
+
 ## Dosyalar
 
 | Klasör | İçerik |
