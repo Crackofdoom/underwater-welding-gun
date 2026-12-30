@@ -1,0 +1,18 @@
+{
+ "stroke": 190.0,
+ "pitch": 38.0,
+ "wheel": [
+  -42.0,
+  -21.2
+ ],
+ "trigger": [
+  -140.0,
+  -28.0
+ ],
+ "arm_swing": 24.0,
+ "trigger_swing": 17.080986363737352,
+ "rod_travel": 4.158233816355187,
+ "feed_per_pull": 7.539822368615504,
+ "electrode_rear": -316.0,
+ "electrode_length": 350.0
+}

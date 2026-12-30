@@ -1,0 +1,23 @@
+part,qty,material,supports,size_mm,volume_cm3,orientation
+shell_right,1,PETG / ASA,yes,246 x 74 x 29,208.0,"split face down, supports only inside the cavities"
+shell_left,1,PETG / ASA,yes,246 x 74 x 29,240.0,"split face down, supports only inside the cavities"
+grip,1,PETG / ASA,yes,128 x 189 x 50,359.3,on its side
+guard_upper,1,PETG / ASA,yes,64 x 90 x 123,66.5,standing on the parting face
+guard_lower,1,PETG / ASA,yes,105 x 90 x 146,73.4,standing on the foot face
+grip_pad_right,1,TPU 95A,no,63 x 96 x 5,6.8,flat side down
+grip_pad_left,1,TPU 95A,no,63 x 96 x 5,6.8,flat side down
+nozzle,1,PETG,yes,24 x 24 x 22,5.1,"mock-up only, ceramic or phenolic on a real tool"
+trigger,1,PETG / PA,yes,25 x 116 x 28,26.7,on its side
+pull_rod,1,PETG / PA,no,106 x 18 x 4,3.1,flat
+drive_arm,1,PETG / PA,no,27 x 21 x 5,1.5,flat
+pawl,2,PETG / PA,no,6 x 14 x 5,0.2,"flat, print 2"
+feed_wheel,1,PETG / PA,no,36 x 36 x 18,14.9,"wheel down, ratchet up"
+pressure_lever,1,PETG / PA,yes,84 x 38 x 22,12.5,on its side
+idler,1,PETG,no,16 x 16 x 10,1.9,axis vertical
+end_cap,1,PETG,no,16 x 16 x 21,2.8,closed end down
+stage_0,1,PETG,no,40 x 40 x 56,8.2,"standing, collar down, lip up"
+stage_1,1,PETG,no,32 x 32 x 50,6.5,"standing, collar down, lip up"
+stage_2,1,PETG,no,27 x 27 x 50,5.4,"standing, collar down, lip up"
+stage_3,1,PETG,no,22 x 22 x 50,4.4,"standing, collar down, lip up"
+stage_4,1,PETG,no,18 x 18 x 50,3.3,"standing, collar down, lip up"
+stage_5,1,PETG,no,13 x 13 x 50,2.2,"standing, collar down, lip up"
