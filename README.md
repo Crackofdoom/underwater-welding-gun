@@ -11,6 +11,55 @@ Tetikle elektrot süren, teleskopik gövdeli su altı kaynak tabancası tasarım
 >
 > *Design prototype. Never energise the printed version. Insulation, current path, heat and diver safety are untested and uncertified.*
 
+## Galeri
+
+### Render
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="renders/hero.png"><img src="renders/hero.png" alt="Genel görünüm"></a><br><b>Genel görünüm</b></td>
+<td align="center" width="50%"><a href="renders/side.png"><img src="renders/side.png" alt="Yandan"></a><br><b>Yandan</b></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="renders/back.png"><img src="renders/back.png" alt="Arkadan, kaşık korumanın içi"></a><br><b>Arkadan, kaşık korumanın içi</b></td>
+<td align="center" width="50%"><a href="renders/retracted.png"><img src="renders/retracted.png" alt="Teleskop kapalı"></a><br><b>Teleskop kapalı</b></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="renders/mechanism.png"><img src="renders/mechanism.png" alt="İç mekanizma"></a><br><b>İç mekanizma</b></td>
+<td align="center" width="50%"><a href="renders/exploded.png"><img src="renders/exploded.png" alt="Patlatılmış görünüm"></a><br><b>Patlatılmış görünüm</b></td>
+</tr>
+</table>
+
+### Teknik çizim
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="drawings/png/sheet-1.png"><img src="drawings/png/sheet-1.png" alt="1. Genel montaj"></a><br><b>1. Genel montaj</b></td>
+<td align="center" width="50%"><a href="drawings/png/sheet-2.png"><img src="drawings/png/sheet-2.png" alt="2. Kesit: açık ve kapalı"></a><br><b>2. Kesit: açık ve kapalı</b></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="drawings/png/sheet-3.png"><img src="drawings/png/sheet-3.png" alt="3. Sürme mekanizması"></a><br><b>3. Sürme mekanizması</b></td>
+<td align="center" width="50%"><a href="drawings/png/sheet-4.png"><img src="drawings/png/sheet-4.png" alt="4. Teleskop tüpleri"></a><br><b>4. Teleskop tüpleri</b></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="drawings/png/sheet-5.png"><img src="drawings/png/sheet-5.png" alt="5. Gövde, sağ yarı"></a><br><b>5. Gövde, sağ yarı</b></td>
+<td align="center" width="50%"><a href="drawings/png/sheet-6.png"><img src="drawings/png/sheet-6.png" alt="6. Kabza"></a><br><b>6. Kabza</b></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="drawings/png/sheet-7.png"><img src="drawings/png/sheet-7.png" alt="7. Kaşık koruma"></a><br><b>7. Kaşık koruma</b></td>
+<td align="center" width="50%"><a href="drawings/png/sheet-8.png"><img src="drawings/png/sheet-8.png" alt="8. Mekanizma parçaları"></a><br><b>8. Mekanizma parçaları</b></td>
+</tr>
+</table>
+
+### Eskizler
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="docs/sketches/concept_new_line_sketch.jpg"><img src="docs/sketches/concept_new_line_sketch.jpg" alt="Yeni eskiz (modelin formu)"></a><br><b>Yeni eskiz (modelin formu)</b></td>
+<td align="center" width="50%"><a href="docs/sketches/concept_old_marker.jpg"><img src="docs/sketches/concept_old_marker.jpg" alt="Eski sürüm (renkler)"></a><br><b>Eski sürüm (renkler)</b></td>
+</tr>
+</table>
+
 ## Nasıl çalışıyor
 
 ![Mekanizma](renders/mechanism.png)
@@ -28,14 +77,6 @@ Tetikle elektrot süren, teleskopik gövdeli su altı kaynak tabancası tasarım
 | Teleskop stroku | 190 mm |
 | Tam strok | yaklaşık 25 tetik çekişi |
 | Ölçü (kablosuz, açık) | 359 × 90 × 265 mm |
-
-![Patlatılmış görünüm](renders/exploded.png)
-
-| Açık (yeni elektrot) | Kapalı (strok sonu) |
-|---|---|
-| ![](renders/hero.png) | ![](renders/retracted.png) |
-
-Animasyon: [`renders/feed_animation.mp4`](renders/feed_animation.mp4)
 
 ## Dosyalar
 
@@ -105,11 +146,5 @@ python src/export_all.py                 # STEP, STL, 3MF, GLB
 uv tool install cad && cad run src/drawings.py
 blender -b --python src/blender_scene.py -- . blender/underwater_welding_gun.blend
 ```
-
-## Eskizler
-
-| Yeni eskiz (modelin formu) | Eski sürüm (renkler) |
-|---|---|
-| ![](docs/sketches/concept_new_line_sketch.jpg) | ![](docs/sketches/concept_old_marker.jpg) |
 
 Tasarım: Mert Şeftali
